@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f4d2e">
+<title>GrainLedger</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GrainLedger">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="padding:2rem">GrainLedger needs JavaScript to run.</p></noscript>
+<script src="lib/exceljs.min.js"></script>
+<script src="lib/jspdf.umd.min.js"></script>
+<script src="storage.js"></script>
+<script src="ui.js"></script>
+<script src="inventory.js"></script>
+<script src="parties.js"></script>
+<script src="transport.js"></script>
+<script src="transactions.js"></script>
+<script src="billing.js"></script>
+<script src="reports.js"></script>
+<script src="accounts.js"></script>
+<script src="finance.js"></script>
+<script src="returns.js"></script>
+<script src="backup.js"></script>
+<script src="dashboard.js"></script>
+<script src="home.js"></script>
+<script src="app.js"></script>
+<script>if ("serviceWorker" in navigator) { window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); }); }
+window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); window.__glInstall = e; document.dispatchEvent(new CustomEvent("gl:installable")); });
+window.addEventListener("appinstalled", function () { window.__glInstall = null; document.dispatchEvent(new CustomEvent("gl:installable")); });</script>
+</body>
+</html>
